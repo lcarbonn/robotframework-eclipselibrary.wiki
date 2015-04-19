@@ -11,25 +11,25 @@ Prerequisites:
   * [Install Python, Jython and Robot Framework.](http://code.google.com/p/robotframework/wiki/Installation)
 You may install one of the two solutions bellow depending on what you want to test:
   * Eclipse RCP application using SWT widgets
-    * [Install Eclipse Library for Eclipse RCP/SWT application](InstallationForEclipse.md)
+    * [Install Eclipse Library for Eclipse RCP/SWT application](InstallationForEclipse)
   * Java application using SWT widgets
-    * [Install Eclipse Library for Java/SWT application](InstallationForSwt.md)
+    * [Install Eclipse Library for Java/SWT application](InstallationForSwt)
 
 ## Eclipse Library Concepts and Samples ##
-  * [Some test Concepts](Concept.md)
+  * [Some test Concepts](Concept)
 
 ## Keyword Documentation ##
-  * [Keywords documentation and xml file for completion in RIDE](Documentation.md)
+  * [Keywords documentation and xml file for completion in RIDE](Documentation)
 
 ## Files Download ##
 Since google code doesn't support new Donwloads, files are now shared [here](https://drive.google.com/folderview?id=0B9-7aWAWw2o8VHQ4V3JlU3d5bkU)
 
 ## News ##
   * 2015-02-07 **Eclipse Update Site**, Eclipse update site url for plugin changed
-  * 2014-07-21 **[Eclipse Library 0.20](ChangeLog.md)**, Add support of GEF, Add support of E4 applications
-  * 2013-05-13 **[Eclipse Library 0.18](ChangeLog.md)**, Improvment of Eclipse loading
-  * 2011-10-09 **[Eclipse Library 0.17](ChangeLog.md)**, Pressshortcut correction
-  * 2011-07-19 **[Eclipse Library 0.16](ChangeLog.md)**, Add SWTBot Pressshortcut support
+  * 2014-07-21 **[Eclipse Library 0.20](ChangeLog)**, Add support of GEF, Add support of E4 applications
+  * 2013-05-13 **[Eclipse Library 0.18](ChangeLog)**, Improvment of Eclipse loading
+  * 2011-10-09 **[Eclipse Library 0.17](ChangeLog)**, Pressshortcut correction
+  * 2011-07-19 **[Eclipse Library 0.16](ChangeLog)**, Add SWTBot Pressshortcut support
   * 2011-03-12 **Eclipse Library 0.15**, Support of Java/SWT application (Non Eclipse/RCP)
   * 2011-02-24 **Eclipse Library 0.14**, Eclipse VM exit catched and Log keyword for eclipse library
   * 2010-11-16 **Eclipse Library 0.13**, Run.py correction and Plugin installation control
