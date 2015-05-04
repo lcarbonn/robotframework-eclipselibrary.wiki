@@ -25,6 +25,7 @@ You may install one of the two solutions bellow depending on what you want to te
 Since google code doesn't support new Donwloads, files are now shared [here](https://drive.google.com/folderview?id=0B9-7aWAWw2o8VHQ4V3JlU3d5bkU)
 
 ## News ##
+  * 2015-05-04 **Eclipse Library 0.21**, support of CTRL+SPACE and CTRL+ENTER in press shortcut
   * 2015-02-07 **Eclipse Update Site**, Eclipse update site url for plugin changed : http://update-site.scrumvision.org/
   * 2014-07-21 **[Eclipse Library 0.20](ChangeLog)**, Add support of GEF, Add support of E4 applications
   * 2013-05-13 **[Eclipse Library 0.18](ChangeLog)**, Improvment of Eclipse loading
