@@ -10,8 +10,8 @@ Robotframework Eclipse Library compatibility :
 
 ## Eclipse Plugin ##
 > Before using Eclipse Library, you should install a plugin under Eclipse.
-  * Robotframework Eclipse Library plugin for SWTBot update site
-> > `http://update-site.scrumvision.org/`
+  * Robotframework Eclipse Library plugin for SWTBot update site:
+  * `http://update-site.scrumvision.org/`
 
 
 > This plugin should ask you installing SWTBot normaly.
