@@ -14,7 +14,7 @@ Robotframework Eclipse Library is based on [SWTBot tool](http://www.eclipse.org/
   * Then you can call widget specific keywords on it.
 
 ## Time Format ##
-`EclipseLibrary` use the same format of time than [RobotFramework](http://robotframework.googlecode.com/svn/tags/robotframework-2.5.4/doc/userguide/RobotFrameworkUserGuide.html#time-format)
+`EclipseLibrary` use the same format of time than [RobotFramework](http://robotframework.org/robotframework/latest/RobotFrameworkUserGuide.html#time-format)
 
 Example : 1d 2h 3m 4s 5ms
 
