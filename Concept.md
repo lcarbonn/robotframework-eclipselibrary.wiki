@@ -28,4 +28,4 @@ Example : 1d 2h 3m 4s 5ms
 ## Sample test cases ##
 Those test cases are used for kind of unit testing of the library.
 You could use it as per samples.
-  * http://robotframework-eclipselibrary.googlecode.com/svn/trunk/org.lcx.robotframework.eclipselibrary-testcases/
+  * https://github.com/lcarbonn/robotframework-eclipselibrary/tree/master/org.lcx.robotframework.eclipselibrary-testcases
