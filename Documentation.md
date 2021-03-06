@@ -2,7 +2,7 @@
 
 ## Keywords documentation ##
 
-[Eclipse Library keywords documentation](http://robotframework-eclipselibrary.googlecode.com/svn/trunk/org.lcx.robotframework.eclipselibrary-testcases/documentation/EclipseLibrary.html)
+[Eclipse Library keywords documentation](https://github.com/lcarbonn/robotframework-eclipselibrary/blob/master/org.lcx.robotframework.eclipselibrary-testcases/documentation/EclipseLibrary.html)
 
 ## Keywords completion for RIDE ##
 
@@ -10,4 +10,4 @@ Additional XML file is provided to use keyword completion with [RIDE](http://cod
 
 This file should be added to PYTHONPATH
 
-Download [EclipseLibrary.xml](http://robotframework-eclipselibrary.googlecode.com/svn/trunk/org.lcx.robotframework.eclipselibrary-testcases/documentation/EclipseLibrary.xml)
+Download [EclipseLibrary.xml](https://github.com/lcarbonn/robotframework-eclipselibrary/blob/master/org.lcx.robotframework.eclipselibrary-testcases/documentation/EclipseLibrary.xml)
